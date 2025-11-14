@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "625768913593",
+    "project_id": "centre-52bbb",
+    "storage_bucket": "centre-52bbb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:625768913593:android:532e7aa6e8a969ca1e1968",
+        "android_client_info": {
+          "package_name": "com.center.certif.certif"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXmUlKkFe4XOQjISf_kyG0tTrM55SaaKc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
